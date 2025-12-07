@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+:root{
+  --dark-blue:#252842,
+  --sky-blue:#23A650,
+  --light-sky-blue:#b2e3ff,
+  --light-orange:#e77c40,
+  --red:#e74040,
+  --light-pink:#ffDCD1,
+  --light-gray:#737373,
+  --yellow:#f3CD03,
+  --green:#2DC071,
+  --light-green:#B9EAAB,
+}
+ 
+body{
+  font-family: "Montserrat", sans-serif;
+}
+
+

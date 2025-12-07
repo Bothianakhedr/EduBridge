@@ -1,0 +1,1 @@
+export const navItems = ["Home" ,"Product" ,"Pricing" , "Contact"]
